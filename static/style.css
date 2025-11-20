@@ -1,0 +1,56 @@
+body {
+  background: linear-gradient(135deg, #2c3e50, #3498db);
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  padding-top: 50px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 10px;
+  justify-content: center;
+}
+
+button.cell {
+  width: 100px;
+  height: 100px;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #2c3e50;
+  background-color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button.cell:hover {
+  background-color: #f1c40f;
+}
+
+.winner {
+  font-size: 1.5rem;
+  margin-top: 20px;
+  font-weight: bold;
+  color: #2ecc71;
+}
+
+.reset-btn {
+  margin-top: 20px;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.reset-btn:hover {
+  background-color: #c0392b;
+}
